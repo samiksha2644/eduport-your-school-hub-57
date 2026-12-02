@@ -1,14 +1,94 @@
-# Eduport ~Learn, Share, Track, Grow
-# School Management & Academic Support Platform
+# EduPort | School Communication & Academic Support Platform
 
-\<p align="center">   \<strong>Bridging the Gap Between Schools, Students & Parents Through Technology\</strong> \</p>
+<p align="center">
+  <img src="public/favicon.png" alt="EduPort Logo" width="100" />
+</p>
 
-EduPort is a bilingual (English and Marathi) web-based educational platform developed for a school catering to students from **Class 5th to Class 12th**.
+<h3 align="center">Bridging the Gap Between Schools, Students & Parents Through Technology</h3>
 
-The platform aims to centralize school communication, academic information, learning resources, and career guidance under one digital platform. It provides an easy-to-use interface for students, parents, and teachers, along with a dedicated admin dashboard that enables school administrators to manage website content without modifying the source code.
+<p align="center">
+  A centralized, bilingual digital platform designed to enhance school communication, academic accessibility, and student career development.
+</p>
 
-**Project Status:** Deployed | Currently in Testing Phase
-**Expected User Base:** Approximately 2,000 users
+## Tech Stack
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</p>
+
+---
+
+## Live Project
+
+**EduPort** is a web-based school platform developed for an educational institution serving students from Class 5th to Class 12th.
+
+The platform brings school announcements, academic resources, examination guidance, career counselling, and school-related information together in one accessible digital environment.
+
+Unlike traditional static school websites, EduPort provides a dedicated administrator dashboard through which authorized school staff can manage website content dynamically without modifying the source code.
+
+| Project Details | Description |
+|---|---|
+| Project Name | EduPort |
+| Domain | Educational Technology (EdTech) |
+| Target Audience | Students, Parents, Teachers & School Administration |
+| Academic Range | Class 5th–12th |
+| Interface | English & Marathi |
+| Database | PostgreSQL |
+| Backend Services | Supabase |
+| Deployment | Vercel |
+| Project Status | Deployed – Testing Phase |
+| Estimated User Base | 2,000 users |
+
+**Live Website:** [Visit EduPort]((https://eduport-your-school-hub-57-vbg8.vercel.app/))
+
+---
+
+## Table of Contents
+
+- [Problem Statement](#-problem-statement)
+- [Project Objectives](#-project-objectives)
+- [Key Features](#-key-features)
+- [System Architecture](#-system-architecture)
+- [Application Workflow](#-application-workflow)
+- [Technology Stack](#-technology-stack)
+- [Database & Storage Architecture](#-database--storage-architecture)
+- [Security & Access Control](#-security--access-control)
+- [SDG Alignment](#-sdg-alignment)
+- [Installation & Setup](#-installation--setup)
+- [Challenges & Solutions](#-challenges--solutions)
+- [Future Enhancements](#-future-enhancements)
+
+---
+
+## Problem Statement
+
+Traditional school communication often relies on physical notices, printed circulars, messaging applications, and fragmented information channels.
+
+This creates several challenges:
+
+- Parents may miss important school announcements.
+- Students may struggle to find reliable academic resources.
+- Career and entrance examination information is scattered across multiple platforms.
+- School administrators depend on technical assistance for website updates.
+- Regional-language accessibility is often limited.
+
+EduPort addresses these challenges by providing a centralized, accessible, and administrator-managed educational platform.
+
+## Project Objectives
+
+1. Establish a centralized communication channel between the school and its stakeholders.
+2. Improve access to academic resources and examination information.
+3. Provide structured career guidance for students after Class 10th and 12th.
+4. Enable administrators to manage website content independently.
+5. Improve accessibility through English and Marathi language support.
+6. Promote digital learning and contribute towards Quality Education.
 
 ---
 
@@ -16,29 +96,34 @@ The platform aims to centralize school communication, academic information, lear
 
 ### 1. Dynamic Homepage
 
-- School introduction with a prominent banner image.
-- Vision and Mission section.
-- Announcements and scrolling notice bar.
-- Achievements and school event highlights.
-- Spotlight section for important updates for Class 10th and 12th students.
+- School banner and introduction.
+- Vision and Mission.
+- Scrolling announcement and notice bar.
+- Centralized announcements section.
+- Spotlight news for Class 10th and 12th students.
+- School achievements and event highlights.
 - Principal's Desk.
-- Contact and feedback section.
+- Quick navigation to other sections.
 
 ### 2. Admin Dashboard
 
-- Dedicated admin authentication.
-- Centralized content management.
-- Add, edit, and delete announcements and achievements.
+A centralized content management interface that allows authorized administrators to:
+
+- Create, edit, and delete announcements.
 - Manage homepage banners and spotlight news.
-- Upload gallery images directly from the device.
-- Manage career guidance and examination content.
-- Update school contact information and Google Maps location.
+- Upload and manage gallery photographs.
+- Update examination and scholarship information.
+- Manage learning resources.
+- Edit career guidance content.
+- Add Marathi YouTube video recommendations.
+- Update contact information and school location.
 
-### 3. Gallery
+### 3. Digital Gallery
 
-- Displays photographs of recent school events and activities.
-- Supports image uploads through the admin dashboard.
-- Dynamically displays updated gallery content.
+- Displays photographs of school events and activities.
+- Supports direct image uploads from the administrator's device.
+- Uses cloud storage for image management.
+- Dynamically displays uploaded photographs.
 
 ### 4. Examination & Scholarship Guidance
 
@@ -47,203 +132,422 @@ Dedicated sections for:
 - Scholarship Examination
 - National Means-cum-Merit Scholarship (NMMS)
 
-Includes:
+Each section includes:
 
 - Examination overview.
 - Eligibility criteria.
-- Examination pattern (MAT and SAT).
-- Syllabus information.
-- Previous-year question papers and study resources.
+- Examination pattern.
+- MAT (Mental Ability Test).
+- SAT (Scholastic Aptitude Test).
+- Syllabus.
+- Learning resources and reference links.
 
 ### 5. Learning Resource Hub
 
-- Centralized educational resource repository.
+- Centralized repository for academic resources.
 - PDF-based study material uploads.
-- Class and subject-based filtering.
-- Resources for scholarship and NMMS examinations.
+- Class-wise and subject-wise filtering.
+- Scholarship and NMMS preparation materials.
 
 ### 6. Career Guidance
 
-Structured career guidance for students after Class 10th and Class 12th.
+Structured career information for students after Class 10th and Class 12th.
 
-**After 10th:**
-
+**After Class 10th**
 - Science
 - Commerce
 - Arts
 
-**After 12th:**
-
-- Engineering (JEE)
-- Medical (NEET)
+**After Class 12th**
+- Engineering – JEE
+- Medical – NEET
 - BSc / Research
-- Commerce-related careers
-- Arts-related careers
+- Commerce – CA, CS, CMA, BBA, BCom
+- Arts – Law, Journalism, Psychology
 
-Additional features:
-
-- Entrance examination information (JEE, NEET, MHT-CET, CLAT, NDA).
+**Additional Features**
+- Entrance examination information: JEE, NEET, MHT-CET, CLAT and NDA.
 - Career descriptions and opportunities.
 - Marathi YouTube video recommendations.
 - Interactive career guidance quizzes.
-- Admin-managed career content.
+- Administrator-managed career information.
 
 ### 7. Bilingual Interface
 
 - English and Marathi language support.
 - Easy language switching.
-- Designed to improve accessibility for regional-language users.
+- Regional-language accessibility for parents and students.
 
-### 8. Contact & Location
+### 8. Contact & School Information
 
 - Contact and feedback form.
-- Editable school phone number, email, and address.
-- Embedded Google Maps location in the footer.
-
----
-
-## Technology Stack
-
-| Technology         | Purpose                             |
-| ------------------ | ----------------------------------- |
-| React.js           | Frontend development                |
-| Supabase           | Backend services and database       |
-| PostgreSQL         | Relational database                 |
-| Supabase Auth      | Admin authentication                |
-| Supabase Storage   | Image and PDF storage               |
-| Tailwind CSS / CSS | UI styling                          |
-| Lovable AI         | AI-assisted application development |
-| Cursor             | Code editing and debugging          |
-| Git & GitHub       | Version control                     |
-| Vercel             | Website deployment                  |
-
-*Note: The backend uses Supabase services. Node.js and Express.js are not listed as implemented technologies unless a separate Express backend is actually present in the repository.*
+- School phone number and email.
+- School address.
+- Embedded Google Maps location.
+- Administrator-editable contact information.
 
 ---
 
 ## System Architecture
 
-EduPort follows a client-server architecture with a centralized cloud backend.
+EduPort follows a client-server architecture with a React-based presentation layer and Supabase-powered backend services.
 
-**Application Workflow:**
+### High-Level Architecture
 
-1. The administrator authenticates through the admin login.
-2. The admin dashboard allows authorized content modifications.
-3. Changes are stored in the Supabase PostgreSQL database.
-4. Images and PDF documents are stored using Supabase Storage.
-5. The React frontend retrieves the latest content.
-6. Students, parents, and teachers access the updated information through the website.
+```mermaid
+flowchart TB
+    subgraph USERS["Application Users"]
+        A["School Administrator"]
+        B["Students"]
+        C["Parents"]
+        D["Teachers"]
+    end
 
-This architecture enables centralized content management and access across multiple devices.
+    subgraph FRONTEND["Presentation Layer"]
+        E["React.js Application"]
+        F["Public Website"]
+        G["Admin Dashboard"]
+        H["Bilingual Interface"]
+    end
+
+    subgraph BACKEND["Backend Services - Supabase"]
+        I["Supabase Authentication"]
+        J["PostgreSQL Database"]
+        K["Supabase Storage"]
+        L["Row Level Security"]
+    end
+
+    subgraph DEPLOYMENT["Deployment"]
+        M["Vercel Hosting"]
+    end
+
+    A --> G
+    B --> F
+    C --> F
+    D --> F
+
+    F --> E
+    G --> E
+    H --> E
+
+    E --> I
+    E --> J
+    E --> K
+
+    I --> L
+    J --> L
+    K --> L
+
+    M --> E
+```
+
+### Architecture Components
+
+| Layer | Technology | Responsibility |
+|---|---|---|
+| Presentation | React.js | User interface and dynamic rendering |
+| Authentication | Supabase Auth | Administrator authentication |
+| Database | PostgreSQL | Structured application data |
+| Cloud Storage | Supabase Storage | Images and PDF documents |
+| Security | Supabase RLS | Database access restrictions |
+| Hosting | Vercel | Application deployment |
 
 ---
 
-## Societal Impact – UN Sustainable Development Goal 4
+## Application Workflow
 
-EduPort aligns with **SDG 4: Quality Education**.
+### Admin Content Management Workflow
 
-The platform contributes towards:
+The admin dashboard follows a centralized content management approach.
 
-- Improving access to educational resources.
-- Promoting digital learning.
-- Providing structured career guidance.
-- Increasing awareness of scholarship opportunities.
-- Making educational information accessible in Marathi and English.
-- Strengthening communication between schools and parents.
+```mermaid
+flowchart TD
+    A["Admin Login"] --> B["Authentication Verification"]
+    B --> C{"Authorized Admin?"}
+
+    C -->|No| D["Access Denied"]
+    C -->|Yes| E["Admin Dashboard"]
+
+    E --> F["Select Content Module"]
+
+    F --> G["Announcements"]
+    F --> H["Gallery"]
+    F --> I["Career Guidance"]
+    F --> J["Learning Resources"]
+    F --> K["School Settings"]
+
+    G --> L["Create / Edit / Delete"]
+    H --> M["Upload Image"]
+    I --> L
+    J --> N["Upload PDF"]
+    K --> L
+
+    L --> O["Supabase Database"]
+    M --> P["Supabase Storage"]
+    N --> P
+
+    P --> O
+    O --> Q["Frontend Fetches Updated Content"]
+    Q --> R["Changes Visible on Website"]
+```
+
+### Public User Workflow
+
+```mermaid
+flowchart TD
+    A["User Opens EduPort"] --> B["React Application Loads"]
+    B --> C["Select Language"]
+
+    C --> D["Fetch Public Content"]
+    D --> E["Supabase Database"]
+
+    E --> F["Homepage"]
+    F --> G["Announcements"]
+    F --> H["Gallery"]
+    F --> I["Learning Resources"]
+    F --> J["Career Guidance"]
+    F --> K["Examination Information"]
+
+    G --> L["Display Updated Information"]
+    H --> L
+    I --> L
+    J --> L
+    K --> L
+```
 
 ---
 
-## Installation & Local Setup
+## Technology Stack
+
+| Technology | Usage |
+|---|---|
+| React.js | Component-based frontend development |
+| JavaScript | Application logic |
+| Supabase | Backend-as-a-Service |
+| PostgreSQL | Relational database |
+| Supabase Auth | Authentication |
+| Supabase Storage | File and image storage |
+| Supabase RLS | Database-level access control |
+| CSS / Tailwind CSS | Styling and responsive UI |
+| Git & GitHub | Version control |
+| Lovable AI | AI-assisted development |
+| Cursor | Code editing and debugging |
+| Vercel | Deployment and hosting |
+
+*Note: Supabase provides the backend services used by this application. Node.js and Express.js are not claimed as separate implemented backend technologies.*
+
+---
+
+## Database & Storage Architecture
+
+EduPort uses PostgreSQL through Supabase for structured and persistent data storage.
+
+The application separates structured information from uploaded media.
+
+```mermaid
+flowchart TD
+    A["EduPort Application"] --> B["Supabase"]
+
+    B --> C["PostgreSQL Database"]
+    B --> D["Supabase Storage"]
+
+    C --> E["Announcements"]
+    C --> F["Gallery Metadata"]
+    C --> G["Career Guidance"]
+    C --> H["Examination Content"]
+    C --> I["Learning Resources Metadata"]
+    C --> J["Contact & Settings"]
+    C --> K["Authentication & User Data"]
+
+    D --> L["Gallery Images"]
+    D --> M["Learning Resource PDFs"]
+    D --> N["Website Images"]
+
+    G -. "Video URLs" .-> O["YouTube"]
+```
+
+**Database Responsibilities**
+
+- Store structured website content.
+- Maintain administrator and authentication information.
+- Store references to uploaded files.
+- Support dynamic content retrieval.
+- Preserve updates across devices and sessions.
+
+**Storage Responsibilities**
+
+- Store gallery photographs.
+- Store uploaded PDF documents.
+- Store other application media.
+
+---
+
+## Security & Access Control
+
+EduPort follows an administrator-controlled content management model.
+
+**Public Users**
+- View announcements and achievements.
+- Access gallery images.
+- Browse academic resources.
+- Read career guidance information.
+- Access school contact information.
+
+**Administrator**
+- Access the protected admin dashboard.
+- Manage website content.
+- Upload and delete media.
+- Modify school information.
+
+### Security Mechanisms
+
+- Supabase Authentication for identity verification.
+- Row Level Security (RLS) for database-level permissions.
+- Public read access only for intended public content.
+- Restricted administrative write operations.
+- Environment variables for application configuration.
+
+---
+
+## SDG Alignment – Quality Education
+
+EduPort contributes to **United Nations Sustainable Development Goal 4 (SDG 4): Quality Education**.
+
+| SDG Objective | EduPort Contribution |
+|---|---|
+| Educational Accessibility | Centralized access to learning materials |
+| Digital Learning | Online study resources and examination preparation |
+| Career Awareness | Structured career guidance |
+| Equal Access to Information | English and Marathi interfaces |
+| Educational Opportunities | Scholarship information and resources |
+
+The platform aims to make educational information more accessible and strengthen the digital connection between schools, students, and parents.
+
+---
+
+## Installation & Setup
 
 Follow these steps to run EduPort locally.
 
-**1. Clone the repository**
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+- Supabase project credentials
+
+### 1. Clone the Repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone YOUR_GITHUB_REPOSITORY_URL
 ```
 
-**2. Navigate to the project directory**
+### 2. Navigate to the Project
 
 ```bash
 cd eduport
 ```
 
-**3. Install dependencies**
+### 3. Install Dependencies
 
 ```bash
 npm install
 ```
 
-**4. Configure environment variables**
+### 4. Configure Environment Variables
 
-Create a `.env` file in the project root:
+Create a `.env` file in the project root.
 
 ```env
 VITE_SUPABASE_URL=your_supabase_project_url
-VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+VITE_SUPABASE_ANON_KEY=your_supabase_publishable_or_anon_key
 ```
 
-Use the appropriate public Supabase key configured for your project. Never expose a Supabase service-role key in frontend code.
+Use the appropriate public Supabase key for your project. Never expose the service-role key in frontend code.
 
-**5. Start the development server**
+### 5. Start the Development Server
 
 ```bash
 npm run dev
 ```
 
-The application will be available at the local development URL displayed in your terminal.
+The application will run at the local URL displayed in the terminal.
 
 ---
 
-## Challenges & Technical Learnings
+## Challenges & Solutions
 
-During development, several real-world technical challenges were encountered and addressed:
+Developing EduPort involved solving several practical full-stack development challenges.
 
-- Configuring admin authentication and access control.
-- Resolving Supabase Row Level Security (RLS) policy errors.
-- Implementing image and PDF uploads through cloud storage.
-- Fixing data persistence issues caused by browser-based local storage.
-- Ensuring synchronization of data across multiple devices.
-- Resolving dynamic content rendering and database update issues.
-- Troubleshooting deployment and client-side routing issues on Vercel.
-- Customizing application branding and favicon.
+| Challenge | Solution / Learning |
+|---|---|
+| Authentication inconsistencies | Debugged Supabase authentication and session handling |
+| RLS policy errors | Reviewed and corrected database and storage access policies |
+| Image and PDF upload failures | Configured cloud storage and associated database records |
+| Admin changes disappearing | Migrated editable content to persistent cloud storage |
+| Cross-device synchronization | Used centralized database storage instead of browser-local data |
+| Content not updating immediately | Improved frontend data fetching and state refresh |
+| Vercel routing errors | Investigated SPA fallback and deployment configuration |
+| Default branding | Customized favicon and website assets |
 
-The project provided practical exposure to full-stack application development, cloud database management, authentication, debugging, deployment, and AI-assisted software development.
+These challenges provided practical experience in cloud integration, database security, authentication, debugging, deployment, and application architecture.
 
 ---
 
-## Future Scope
+## Future Enhancements
 
-Potential enhancements include:
+Potential improvements for future versions include:
 
 - Dedicated student and parent accounts.
-- Attendance tracking and academic performance monitoring.
+- Attendance and academic performance tracking.
 - Online fee management.
 - Push notifications for important announcements.
 - Advanced academic calendar and school diary.
 - AI-powered educational assistant.
-- Student progress analytics.
+- Personalized learning recommendations.
+- Student performance analytics.
 
 ---
 
 ## Project Impact
 
 - Developed for a school serving students from Class 5th to Class 12th.
-- Designed to support approximately 2,000 students, parents, and school staff.
-- Provides bilingual educational accessibility.
-- Enables non-technical administrators to manage website content independently.
-- Currently deployed and undergoing testing before regular school usage.
+- Designed to support an estimated user base of approximately 2,000.
+- Provides bilingual access to educational information.
+- Enables non-technical school staff to manage website content independently.
+- Centralizes academic resources, career guidance, and school announcements.
+- Deployed and undergoing testing before regular school use.
 
 ---
 
-## Acknowledgements
+## Screenshots
+
+Add screenshots of the actual deployed application here.
+
+| Homepage | Admin Dashboard |
+|---|---|
+| Add homepage screenshot | Add admin dashboard screenshot |
+
+| Career Guidance | Learning Resource Hub |
+|---|---|
+| Add career guidance screenshot | Add learning resources screenshot |
+
+---
+
+## Acknowledgements & Resources
 
 - [React Documentation](https://react.dev/)
 - [Supabase Documentation](https://supabase.com/docs)
+- [PostgreSQL Documentation](https://www.postgresql.org/docs/)
 - [Vercel Documentation](https://vercel.com/docs)
-- [Tailwind CSS Documentation](https://tailwindcss.com/docs)
+- [GitHub Documentation](https://docs.github.com/)
 
 ---
 
-**EduPort – Making Education More Accessible, Connected & Digital.**
+<p align="center">
+  <strong>EduPort – Making Education More Accessible, Connected & Digital.</strong>
+</p>
+
+<p align="center">
+  Built with a vision to support Quality Education through technology.
+</p>
