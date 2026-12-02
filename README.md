@@ -520,17 +520,6 @@ Potential improvements for future versions include:
 
 ---
 
-## Screenshots
-
-Add screenshots of the actual deployed application here.
-
-| Homepage | Admin Dashboard |
-|---|---|
-| Add homepage screenshot | Add admin dashboard screenshot |
-
-| Career Guidance | Learning Resource Hub |
-|---|---|
-| Add career guidance screenshot | Add learning resources screenshot |
 
 ---
 
