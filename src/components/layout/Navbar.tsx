@@ -1,13 +1,18 @@
 import React, { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { useLanguage } from "@/contexts/LanguageContext";
-import { useAuth } from "@/contexts/AuthContext";
 import { Menu, X, Globe } from "lucide-react";
+import type { Language, TranslationKeys } from "@/i18n/translations";
 import schoolLogo from "@/assets/school-logo.jpeg";
 
-const Navbar: React.FC = () => {
-  const { lang, t, toggleLanguage } = useLanguage();
-  const { isAdmin, signOut } = useAuth();
+interface NavbarProps {
+  lang: Language;
+  t: TranslationKeys;
+  toggleLanguage: () => void;
+  isAdmin: boolean;
+  signOut: () => Promise<void>;
+}
+
+const Navbar: React.FC<NavbarProps> = ({ lang, t, toggleLanguage, isAdmin, signOut }) => {
   const [mobileOpen, setMobileOpen] = useState(false);
   const location = useLocation();
 

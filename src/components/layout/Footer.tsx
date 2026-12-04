@@ -1,13 +1,16 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import { useLanguage } from "@/contexts/LanguageContext";
-import { useData } from "@/contexts/DataContext";
 import { Mail, Phone, MapPin, Facebook, Twitter, Instagram, Youtube } from "lucide-react";
+import type { TranslationKeys } from "@/i18n/translations";
+import type { SiteData } from "@/contexts/DataContext";
 import schoolLogo from "@/assets/school-logo.jpeg";
 
-const Footer: React.FC = () => {
-  const { t } = useLanguage();
-  const { data } = useData();
+interface FooterProps {
+  t: TranslationKeys;
+  data: SiteData;
+}
+
+const Footer: React.FC<FooterProps> = ({ t, data }) => {
 
   const links = [
     { to: "/", label: t.nav.home },

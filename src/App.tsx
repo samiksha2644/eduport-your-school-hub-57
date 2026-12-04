@@ -4,8 +4,11 @@ import { Toaster as Sonner } from "@/components/ui/sonner";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { LanguageProvider } from "@/contexts/LanguageContext";
+import { useLanguage } from "@/contexts/LanguageContext";
 import { DataProvider } from "@/contexts/DataContext";
+import { useData } from "@/contexts/DataContext";
 import { AuthProvider } from "@/contexts/AuthContext";
+import { useAuth } from "@/contexts/AuthContext";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import Index from "./pages/Index";
@@ -22,6 +25,42 @@ import CareerGuidancePage from "./pages/CareerGuidancePage";
 
 const queryClient = new QueryClient();
 
+const AppContent = () => {
+  const { lang, t, toggleLanguage } = useLanguage();
+  const { isAdmin, signOut } = useAuth();
+  const { data } = useData();
+
+  return (
+    <BrowserRouter>
+      <div className="flex flex-col min-h-screen">
+        <Navbar
+          lang={lang}
+          t={t}
+          toggleLanguage={toggleLanguage}
+          isAdmin={isAdmin}
+          signOut={signOut}
+        />
+        <main className="flex-1">
+          <Routes>
+            <Route path="/" element={<Index />} />
+            <Route path="/vision-mission" element={<VisionMission />} />
+            <Route path="/gallery" element={<GalleryPage />} />
+            <Route path="/announcements" element={<AnnouncementsPage />} />
+            <Route path="/visiting-hours" element={<VisitingHours />} />
+            <Route path="/contact" element={<Contact />} />
+            <Route path="/examinations" element={<ExaminationsPage />} />
+            <Route path="/career-guidance" element={<CareerGuidancePage />} />
+            <Route path="/admin-login" element={<AdminLogin />} />
+            <Route path="/admin" element={<AdminDashboard />} />
+            <Route path="*" element={<NotFound />} />
+          </Routes>
+        </main>
+        <Footer t={t} data={data} />
+      </div>
+    </BrowserRouter>
+  );
+};
+
 const App = () => (
   <QueryClientProvider client={queryClient}>
     <TooltipProvider>
@@ -30,27 +69,7 @@ const App = () => (
           <DataProvider>
             <Toaster />
             <Sonner />
-            <BrowserRouter>
-              <div className="flex flex-col min-h-screen">
-                <Navbar />
-                <main className="flex-1">
-                  <Routes>
-                    <Route path="/" element={<Index />} />
-                    <Route path="/vision-mission" element={<VisionMission />} />
-                    <Route path="/gallery" element={<GalleryPage />} />
-                    <Route path="/announcements" element={<AnnouncementsPage />} />
-                    <Route path="/visiting-hours" element={<VisitingHours />} />
-                    <Route path="/contact" element={<Contact />} />
-                    <Route path="/examinations" element={<ExaminationsPage />} />
-                    <Route path="/career-guidance" element={<CareerGuidancePage />} />
-                    <Route path="/admin-login" element={<AdminLogin />} />
-                    <Route path="/admin" element={<AdminDashboard />} />
-                    <Route path="*" element={<NotFound />} />
-                  </Routes>
-                </main>
-                <Footer />
-              </div>
-            </BrowserRouter>
+            <AppContent />
           </DataProvider>
         </AuthProvider>
       </LanguageProvider>
