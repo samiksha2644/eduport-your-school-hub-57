@@ -23,6 +23,7 @@ export type Database = {
           title_en: string
           title_mr: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           desc_en?: string
@@ -52,6 +53,7 @@ export type Database = {
           title_en: string
           title_mr: string
         }
+        ComputedFields: never
         Insert: {
           category?: string
           created_at?: string
@@ -92,6 +94,7 @@ export type Database = {
           subjects_mr: string
           video_url: string
         }
+        ComputedFields: never
         Insert: {
           career_options_en?: string
           career_options_mr?: string
@@ -138,6 +141,7 @@ export type Database = {
           name: string
           phone: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           date?: string
@@ -169,6 +173,7 @@ export type Database = {
           sort_order: number
           video_url: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description_en?: string
@@ -199,6 +204,7 @@ export type Database = {
           file_url: string
           id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           exam_id: string
@@ -235,11 +241,12 @@ export type Database = {
           name_mr: string
           overview_en: string
           overview_mr: string
-          reference_links: Json
+          reference_links: NonNullable<Json>
           sort_order: number
           syllabus_en: string
           syllabus_mr: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           eligibility_en?: string
@@ -251,7 +258,7 @@ export type Database = {
           name_mr?: string
           overview_en?: string
           overview_mr?: string
-          reference_links?: Json
+          reference_links?: NonNullable<Json>
           sort_order?: number
           syllabus_en?: string
           syllabus_mr?: string
@@ -267,7 +274,7 @@ export type Database = {
           name_mr?: string
           overview_en?: string
           overview_mr?: string
-          reference_links?: Json
+          reference_links?: NonNullable<Json>
           sort_order?: number
           syllabus_en?: string
           syllabus_mr?: string
@@ -283,6 +290,7 @@ export type Database = {
           id: string
           url: string
         }
+        ComputedFields: never
         Insert: {
           caption_en?: string
           caption_mr?: string
@@ -321,6 +329,7 @@ export type Database = {
           visiting_hours_en: string
           visiting_hours_mr: string
         }
+        ComputedFields: never
         Insert: {
           banner_image?: string
           id?: string
@@ -367,6 +376,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
@@ -409,12 +419,12 @@ export type Tables<
   DefaultSchemaTableNameOrOptions extends
     | keyof (DefaultSchema["Tables"] & DefaultSchema["Views"])
     | { schema: keyof DatabaseWithoutInternals },
-  TableName extends DefaultSchemaTableNameOrOptions extends {
+  TableName extends (DefaultSchemaTableNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof (DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Tables"] &
         DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Views"])
-    : never = never,
+    : never) = never,
 > = DefaultSchemaTableNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -438,11 +448,11 @@ export type TablesInsert<
   DefaultSchemaTableNameOrOptions extends
     | keyof DefaultSchema["Tables"]
     | { schema: keyof DatabaseWithoutInternals },
-  TableName extends DefaultSchemaTableNameOrOptions extends {
+  TableName extends (DefaultSchemaTableNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Tables"]
-    : never = never,
+    : never) = never,
 > = DefaultSchemaTableNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -463,11 +473,11 @@ export type TablesUpdate<
   DefaultSchemaTableNameOrOptions extends
     | keyof DefaultSchema["Tables"]
     | { schema: keyof DatabaseWithoutInternals },
-  TableName extends DefaultSchemaTableNameOrOptions extends {
+  TableName extends (DefaultSchemaTableNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Tables"]
-    : never = never,
+    : never) = never,
 > = DefaultSchemaTableNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -488,11 +498,11 @@ export type Enums<
   DefaultSchemaEnumNameOrOptions extends
     | keyof DefaultSchema["Enums"]
     | { schema: keyof DatabaseWithoutInternals },
-  EnumName extends DefaultSchemaEnumNameOrOptions extends {
+  EnumName extends (DefaultSchemaEnumNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof DatabaseWithoutInternals[DefaultSchemaEnumNameOrOptions["schema"]]["Enums"]
-    : never = never,
+    : never) = never,
 > = DefaultSchemaEnumNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -505,11 +515,11 @@ export type CompositeTypes<
   PublicCompositeTypeNameOrOptions extends
     | keyof DefaultSchema["CompositeTypes"]
     | { schema: keyof DatabaseWithoutInternals },
-  CompositeTypeName extends PublicCompositeTypeNameOrOptions extends {
+  CompositeTypeName extends (PublicCompositeTypeNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof DatabaseWithoutInternals[PublicCompositeTypeNameOrOptions["schema"]]["CompositeTypes"]
-    : never = never,
+    : never) = never,
 > = PublicCompositeTypeNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
